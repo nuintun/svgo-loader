@@ -1,6 +1,6 @@
 {
   "name": "@nuintun/svgo-loader",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "svgo loader for webpack.",
   "type": "module",
   "sideEffects": false,
